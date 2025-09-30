@@ -1,7 +1,7 @@
 
-- Projekt erstellen:            django-admin startproject Weather
+- Projekt erstellen:            django-admin startproject djangochat
 - cd Weather
-- neu App mit Name posts:       python .\manage.py startapp posts
+- neu App mit Name posts:       python .\manage.py startapp chat
 - um projekt zu run :           python .\manage.py runserver 
 
 - bei posta "urls" erstellen 
